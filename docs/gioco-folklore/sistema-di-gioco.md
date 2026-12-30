@@ -1,6 +1,6 @@
 # Sistema di gioco: mosse, classi, armi, incantesimi, salvataggi
 
-Affianca il [concept](concept.md) e il [bestiario esteso](bestiario-esteso.md). Hai chiesto mosse speciali legate al background, salvataggi, armi, incantesimi, potenziamenti e classi con i livelli, con una logica alla D&D. Nomi, numeri e dettagli qui sotto sono tutti una **[proposta]** da discutere.
+Affianca il [concept](concept.md) e il [bestiario esteso](bestiario-esteso.md). Hai chiesto mosse speciali legate al background, salvataggi, armi, incantesimi, potenziamenti e classi con i livelli, con una logica alla D&D. Nomi, numeri e dettagli qui sotto sono una **[proposta]**, salvo dove è scritto **Deciso**.
 
 ## È fattibile?
 
@@ -38,12 +38,27 @@ Esempio con caratteristica 3, a inizio gioco:
 
 La fortuna conta, la bravura di più. Conoscere la leggenda conta più di entrambe: **usare il punto debole raddoppia l'effetto**.
 
+### Quando si vede il dado
+
+**Deciso:** il dado si tira sempre, ma di nascosto, e si vede solo il risultato. Compare sullo schermo quando può cambiare le sorti della partita.
+
+**[proposta]** I momenti decisivi sono:
+
+- il tentativo di redenzione di una creatura antica;
+- il colpo che può portare a zero la tua Volontà;
+- la prima redenzione in una regione nuova;
+- le tre fasi del [mostro finale](mostro-finale.md).
+
+Al massimo una volta per scontro, finale escluso. Se compare troppo spesso perde peso. Quando compare, tutto si ferma, i suoni si spengono e rotola un vecchio dado d'osso.
+
 ### Redimere, non uccidere
 
 - La creatura non ha punti vita ma **Corruzione**. La porti a zero, poi compi il gesto di redenzione della sua leggenda.
 - Tu hai la **Volontà**. Se finisce, la creatura scappa e potrai ritrovarla. Non perdi i progressi.
 
 ## I tre background e le loro mosse
+
+**Deciso:** la scelta del background è definitiva. Per provare gli altri si comincia una nuova partita.
 
 Ogni background ha una risorsa propria e un modo diverso di giocare.
 
@@ -196,14 +211,23 @@ Una parte delle regole ufficiali (SRD 5.2) è pubblicata con licenza Creative Co
 | Classi | 1 per background | 9 |
 | Oggetti | 6 | Da definire |
 | Incantesimi | 4 doni e 3 di livello | Da definire |
-| Creature | Linchetto, Buffardello, Mazapégul, Borda | 99 e oltre |
+| Creature | Linchetto, Buffardello, Mazapégul, Borda | 100, finale compreso |
 | Salvataggio | Automatico, sul telefono | Tre partite, cloud |
+
+## Il tono
+
+**Deciso:** un misto di fiabesco e oscuro.
+
+**[proposta]** Come tradurlo:
+
+- **Fiabesco:** la lente, il bestiario, i folletti, le voci di chi racconta. Colori caldi, tratto da libro illustrato.
+- **Oscuro:** la forma corrotta delle creature, la notte, le leggende tragiche. Paura fatta di attesa e ombre, senza sangue.
+- **Il passaggio:** ogni scontro comincia nell'oscuro e finisce nel fiabesco. La redenzione restituisce i colori.
+- Andando avanti il lato oscuro cresce, fino al finale.
 
 ## Da decidere
 
-1. Il dado si vede rotolare sullo schermo, oppure lavora di nascosto?
-2. Il background è definitivo, o si può cambiare durante la partita?
-3. Si gioca da soli, o più avanti anche con altri?
+1. Si gioca da soli, o più avanti anche con altri?
 
 ## Fonti
 

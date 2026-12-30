@@ -2,7 +2,7 @@
 
 Prima bozza, 30 dicembre 2026. Titolo provvisorio dell'idea globale: *Evil Redemption*. La versione italiana un titolo non ce l'ha ancora.
 
-Le parti segnate con **[proposta]** sono aggiunte mie, da confermare o buttare. Tutto il resto viene dalle tue idee.
+Le parti segnate con **[proposta]** sono aggiunte mie, da confermare o buttare. Tutto il resto viene dalle tue idee. Il tono è un misto di fiabesco e oscuro. Che cosa è deciso e che cosa no è nel [registro delle decisioni](decisioni.md).
 
 ## L'idea in breve
 
@@ -103,7 +103,7 @@ Ogni scheda contiene:
 
 # Le storie
 
-Venticinque creature, almeno una per ogni regione. Altre 74 sono nel [bestiario esteso](bestiario-esteso.md). I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
+Venticinque creature, almeno una per ogni regione. Altre 74 sono nel [bestiario esteso](bestiario-esteso.md). La centesima è il [mostro finale](mostro-finale.md). I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
 
 Affidabilità: **A** = nucleo confermato da più fonti, da uno studio o dalla pagina originale; **B** = una fonte sola, o fonti divulgative; le schede B vanno controllate prima di usarle.
 
@@ -286,8 +286,7 @@ Il rischio maggiore è l'aura in tempo reale: deve essere fluida anche su un tel
 # Da decidere
 
 1. Va bene uno scontro a turni con gesti diversi per ogni creatura, come nel [sistema di gioco](sistema-di-gioco.md)?
-2. Il tono è più fiabesco o più cupo?
-3. Come si chiama la versione italiana?
+2. Come si chiama la versione italiana?
 
 # Fonti
 
