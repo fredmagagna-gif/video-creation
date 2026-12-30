@@ -33,7 +33,7 @@ Le creature dipendono dal luogo: in Toscana si incontra il Linchetto, in Basilic
 
 ### Crescita
 
-Il personaggio si potenzia combattendo e trovando oggetti sacri, mistici o antichi. Con il tempo affronta entità sempre più vecchie e crudeli.
+Il personaggio si potenzia combattendo e trovando oggetti sacri, mistici o antichi. Con il tempo affronta entità sempre più vecchie e crudeli. Mosse per background, classi, armi, incantesimi, livelli e salvataggi sono nel [sistema di gioco](sistema-di-gioco.md).
 
 **[proposta]** Gli oggetti possono venire dalle stesse leggende: ramo di ginepro, scopa di saggina, sacchetto di sale, filo d'oro delle Janas.
 
@@ -103,7 +103,7 @@ Ogni scheda contiene:
 
 # Le storie
 
-Venticinque creature, almeno una per ogni regione. Altre 63 sono nel [bestiario esteso](bestiario-esteso.md). I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
+Venticinque creature, almeno una per ogni regione. Altre 74 sono nel [bestiario esteso](bestiario-esteso.md). I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
 
 Affidabilità: **A** = nucleo confermato da più fonti, da uno studio o dalla pagina originale; **B** = una fonte sola, o fonti divulgative; le schede B vanno controllate prima di usarle.
 
@@ -167,8 +167,8 @@ Il folletto della Lucchesia, della Garfagnana e della Versilia entra nelle camer
 
 **Redenzione:** lo costringi a contare, e stavolta lo aiuti a finire.
 
-### Buffardello, Toscana (B)
-Cugino del Linchetto, gira tra Garfagnana e Lunigiana. È piccolo, vestito di rosso, con le scarpe a punta, e sa trasformarsi in animale, spesso in volpe. Lo si associa al vento forte. Una scopa sulla porta lo blocca, perché deve contarne le setole.
+### Buffardello, Toscana (A)
+Cugino del Linchetto, gira tra Garfagnana e Lunigiana. È piccolo, vestito di rosso, con le scarpe a punta, e sa trasformarsi in animale, spesso in volpe. Lo si associa al vento forte, e in certi racconti è lui stesso una folata. Una scopa sulla porta lo blocca, perché deve contarne le setole.
 
 **Redenzione:** riconosci quale animale è lui prima che cambi il vento.
 
@@ -285,7 +285,7 @@ Il rischio maggiore è l'aura in tempo reale: deve essere fluida anche su un tel
 
 # Da decidere
 
-1. Che tipo di scontro immagini: riflessi, turni, gesti sullo schermo, enigmi?
+1. Va bene uno scontro a turni con gesti diversi per ogni creatura, come nel [sistema di gioco](sistema-di-gioco.md)?
 2. Il tono è più fiabesco o più cupo?
 3. Come si chiama la versione italiana?
 
@@ -315,5 +315,6 @@ Le pagine con l'asterisco sono state lette direttamente; le altre solo attravers
 - Donne di fora: [Religions, MDPI](https://mdpi.com/2077-1444/15/2/161), [Balarm](https://www.balarm.it/news/sette-fate-per-decidere-le-sorti-degli-uomini-l-antica-storia-della-piazzetta-di-palermo-20327)
 - Janas e S'Ammutadori: [Wikipedia, Ammuntadore](https://it.wikipedia.org/wiki/Ammuntadore)*, [L'Unione Sarda, Janas](https://www.unionesarda.it/bella-sardegna/le-janas-le-fate-sarde-della-notte-e-della-memoria-vbuhoaml), [Italia.it](https://www.italia.it/it/sardegna/cosa-fare/domus-de-janas-unesco), [L'Unione Sarda, S'Ammutadori](https://www.unionesarda.it/bella-sardegna/leggende-e-tradizioni/tziu-masedu-lo-scorbutico-vecchietto-che-puniva-i-bambini-ji8teysl)
 - Mazariol, Sbilfs, Malombra, Thyrus, Fata Morgana: [Bestiario d'Italia, Monster Movie](https://monstermovieitalia.com/2019/02/21/bestiario-italia-mappa-creature-leggendarie-racconti-regioni/)*
+- Buffardello e controllo generale: [Archivio Mostri Italiani](https://www.danilospadaro.it/mostri-italiani/archivio/)*
 - Tecnica: [ML Kit, segmentazione dei soggetti](https://developers.google.com/ml-kit/vision/subject-segmentation/android)*
 - Norme: [Google Play, norme per le famiglie](https://support.google.com/googleplay/android-developer/answer/9893335)*

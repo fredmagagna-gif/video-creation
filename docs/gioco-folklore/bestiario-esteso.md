@@ -1,13 +1,13 @@
 # Bestiario esteso
 
-Seconda raccolta, da affiancare alle 25 schede del [concept](concept.md). Le storie vengono dal *Bestiario d'Italia* di Monster Movie (Matteo Berta, Alessandro Sivieri, Giovanni Siclari), riscritte con parole nostre.
+Seconda raccolta, da affiancare alle 25 schede del [concept](concept.md). Le storie vengono soprattutto dal *Bestiario d'Italia* di Monster Movie (Matteo Berta, Alessandro Sivieri, Giovanni Siclari). Altre undici arrivano dall'*Archivio Mostri Italiani* di Danilo Spadaro e da *Mitologie del Mondo*. Sono tutte riscritte con parole nostre.
 
 **Come leggerla**
 
 - **Rango [proposta]:** *comune* si incontra spesso, *rara* ogni tanto, *antica* è uno scontro importante, da fine regione.
 - **Si nasconde** e **punto debole** seguono la leggenda. Con *(nostro)* sono segnati gli adattamenti.
 - **Redenzione** è sempre una proposta.
-- Tutte le schede hanno per ora una fonte sola: vanno controllate prima dell'uso, come le B del concept.
+- La maggior parte delle schede ha per ora una fonte sola e va controllata prima dell'uso. Più avanti c'è [quello che l'Archivio conferma e quello che mette in dubbio](#controllo-delle-fonti).
 
 ## Nord
 
@@ -83,6 +83,12 @@ In Valle Trompia una donna si fece fondere una gamba con tutto l'oro che aveva, 
 - *Punto debole:* la restituzione.
 - *Redenzione:* rinunci a una parte del tuo tesoro.
 
+**Gigiat** · rara
+In Val Masino è un caprone enorme, peloso e cornuto. Per alcuni protegge la valle e gli escursionisti. Per altri lo inventarono le guide alpine, per burlarsi di un ricco visitatore. Nel 1956 sfilò travestito al Carnevale di Morbegno.
+- *Si nasconde:* rocce, capre, sentieri d'alta quota.
+- *Punto debole:* chi non sta al gioco.
+- *Redenzione:* scopri se hai davanti il guardiano o la burla.
+
 ### Trentino-Alto Adige
 
 **Re Laurino** · antica
@@ -108,6 +114,18 @@ Uno stregone innamorato tese un arcobaleno tra due montagne per attirarla, ma di
 - *Si nasconde:* riflessi colorati.
 - *Punto debole:* i colori.
 - *Redenzione:* ricomponi l'arcobaleno.
+
+**Salvan** · comune
+L'uomo selvatico, grande e con la barba lunga, vive tra boschi e grotte. Non va confuso con il Salvanel del concept, che è un folletto piccolo e dispettoso.
+- *Si nasconde:* tronchi, muschio, grotte.
+- *Punto debole:* la diffidenza.
+- *Redenzione:* gli lasci spazio, e ti insegna la strada *(nostro)*.
+
+**Caccia selvaggia** · antica
+Di notte, sopra le Giudicarie, passano latrati e cacciatori che nessuno vede. In Val Brembana la chiamano Caccia morta. Non è una creatura sola: è un corteo.
+- *Si nasconde:* cielo notturno, cani, rumori lontani.
+- *Punto debole:* chi non risponde al richiamo *(nostro)*.
+- *Redenzione:* lasci passare il corteo e fermi l'ultimo cacciatore.
 
 ### Veneto
 
@@ -148,6 +166,12 @@ Figlia del Vento, si innamorò dell'argonauta Tergesteo. Il padre lo uccise, e l
 - *Si nasconde:* aria, foglie, tende.
 - *Punto debole:* il ricordo.
 - *Redenzione:* la guidi al sommacco dai fiori rossi, nato per il suo amato.
+
+**Krivapete** · rara
+Donne selvatiche del Friuli con i piedi rivolti all'indietro: seguendo le loro orme si va nella direzione sbagliata.
+- *Si nasconde:* impronte, boschi.
+- *Punto debole:* le orme, da leggere al contrario.
+- *Redenzione:* le trovi camminando nel verso opposto.
 
 ### Liguria
 
@@ -204,6 +228,12 @@ Zoccoli di ferro, occhi di fuoco, lingua come una spada: occupa le case lasciate
 - *Si nasconde:* capre, case vuote.
 - *Punto debole:* la filastrocca.
 - *Redenzione:* la reciti a tempo.
+
+**Regolo dei motri** · rara
+A Minucciano, in Garfagnana, è il re dei serpenti. Storie simili, ma non identiche, si trovano in Umbria e nel Lazio. Quella umbra lo vuole vecchissimo e permaloso.
+- *Si nasconde:* serpenti, muretti, boschi umidi.
+- *Punto debole:* l'orgoglio *(nostro)*.
+- *Redenzione:* lo saluti come si saluta un re.
 
 ### Umbria
 
@@ -301,6 +331,12 @@ Un drago di mare con gli occhi grandi come carri. Una ragazza a cui erano spunta
 - *Punto debole:* il rito.
 - *Redenzione:* è già nella tradizione: cade e rinasce.
 
+**Diavolo di Tufara** · rara
+Il martedì grasso attraversa il paese con pelli di capra, corna, lingua rossa e tridente. Lo trattengono a forza con le catene. Alla fine Carnevale viene processato e condannato.
+- *Si nasconde:* maschere, forconi, catene, a Carnevale.
+- *Punto debole:* le catene di chi lo accompagna.
+- *Redenzione:* un processo in cui il giocatore fa la difesa.
+
 ### Campania
 
 **Bella 'Mbriana** · comune
@@ -320,6 +356,12 @@ La sirena che non riuscì a incantare Ulisse. Il mare portò il suo corpo dove s
 - *Si nasconde:* mare, suoni.
 - *Punto debole:* chi resiste al canto.
 - *Redenzione:* la ascolti fino in fondo senza seguirla.
+
+**Manalonga** · rara
+Nel Sannio è uno spirito femminile dei pozzi: una mano lunghissima afferra chi si sporge a guardare. A Rapone, in Basilicata, prende invece l'aspetto di un serpente.
+- *Si nasconde:* pozzi, secchi, canali.
+- *Punto debole:* chi guarda senza sporgersi.
+- *Redenzione:* le stringi la mano invece di fuggire.
 
 ### Puglia
 
@@ -367,6 +409,12 @@ Chi nasce la notte di Natale è condannato a diventare lupo con la luna piena. P
 - *Punto debole:* una puntura.
 - *Redenzione:* un gesto di precisione, non un attacco.
 
+**Cucibocca** · rara
+A Montescaglioso, la sera del 5 gennaio, passano figure con il mantello scuro, la barba di canapa e gli occhiali fatti di bucce d'arancia. Portano una lucerna, una catena spezzata e un lungo ago, per cucire la bocca ai bambini che non dormono.
+- *Si nasconde:* arance, lampade, mantelli, all'Epifania.
+- *Punto debole:* il silenzio.
+- *Redenzione:* resti zitto davanti al microfono finché la lucerna si allontana.
+
 ### Calabria
 
 **Scilla** · antica
@@ -396,7 +444,7 @@ Folletto messinese dal volto umano e le gambe di capra, con mantello nero e capp
 - *Redenzione:* ripulisci il suo angolo di campagna.
 
 **Biddrina** · antica
-Una biscia rimasta nascosta sette anni diventa un mostro di sei metri, con gli occhi rossi come fari. Beve l'acqua sulfurea delle miniere.
+La Regione Siciliana ne colloca la leggenda al Lago Sfondato, vicino a Marianopoli. Secondo il racconto divulgativo, una biscia rimasta nascosta sette anni diventa un mostro di sei metri, con gli occhi rossi come fari. Beve l'acqua sulfurea delle miniere.
 - *Si nasconde:* serpenti, canne, luci rosse.
 - *Punto debole:* l'acqua pulita *(nostro)*.
 - *Redenzione:* torna a essere una biscia.
@@ -433,12 +481,64 @@ Donne morte di parto che per sette anni lavano di notte i panni del loro bambino
 - *Punto debole:* nessuno.
 - *Redenzione:* resti in silenzio finché hanno finito. **Tema delicato**, da trattare con molto rispetto o tenere fuori.
 
+**Su Scultone** · antica
+Un grande serpente viveva in Su Sterru, la voragine del Golgo di Baunei. Il luogo esiste davvero. Alcune versioni danno alla creatura uno sguardo che uccide.
+- *Si nasconde:* serpenti, buche, crepe.
+- *Punto debole:* il suo sguardo, da evitare.
+- *Redenzione:* lo guidi di nuovo in fondo alla voragine, a farle la guardia.
+
+**Boes e Merdules** · antica
+Al Carnevale di Ottana i Boes, maschere di bue cariche di campanacci, vengono guidati e trattenuti dai Merdules. È una lotta tra l'animale e chi vuole dominarlo.
+- *Si nasconde:* maschere, campanacci, buoi.
+- *Punto debole:* il ritmo dei campanacci.
+- *Redenzione:* uno scontro doppio, in cui riporti in pari il passo di entrambi.
+
+## Tutta Italia
+
+**Babau** · comune
+Nessuno sa che aspetto abbia, e non è una dimenticanza: il Babau esiste soltanto come nome, detto per spaventare i bambini. La parola viene dal verso del cane. Già nel 1901 una scrittrice criticava chi lo usava.
+- *Si nasconde:* ovunque sia buio.
+- *Punto debole:* la luce.
+- *Redenzione:* lo disegni tu, e smette di fare paura. **[proposta]** Ogni giocatore avrà un Babau diverso.
+
 ## Idee che nascono da queste storie [proposta]
 
 - **Il telefono come strumento della leggenda.** Soffiare sul microfono per l'Erchitu, restare immobili per il Vitello nero, ascoltare a occhi chiusi la Caurascia, aspettare il tramonto per Re Laurino. Così ogni scontro è diverso, e la scelta tra riflessi, gesti ed enigmi può dipendere dalla creatura.
-- **Creature di calendario.** Krampus a dicembre, Vitello nero a Natale, Badalisc all'Epifania, Scabodda il 7 gennaio, Uomo Cervo a Carnevale.
+- **Creature di calendario.** Krampus a dicembre, Vitello nero a Natale, Badalisc e Cucibocca all'Epifania, Scabodda il 7 gennaio, Uomo Cervo, Diavolo di Tufara, Boes e Merdules a Carnevale.
 - **Creature alleate.** Colapesce, Bella 'Mbriana, Lenghelo e Faia non sono nemici. Aiutano a preparare il finale, in cui bene e male non stanno dove sembra.
 - **Un indizio sul finale già nella tradizione.** Sibilla, Anguane e Pantàsema nascono benefiche e vengono demonizzate più tardi. La trama può partire proprio da qui.
+
+## Controllo delle fonti
+
+L'*Archivio Mostri Italiani* è utile perché dichiara da dove viene ogni notizia e che cosa resta incerto. Qui sotto c'è quello che riferisce l'Archivio; i testi originali che cita non li ho ancora letti.
+
+**Escono rafforzate**
+
+| Creatura | Fonte citata dall'Archivio |
+|---|---|
+| Badalisc | Parco dell'Adamello, sul rito di Andrista e sul suo discorso satirico, la *'ntifunada* |
+| Orcolat | Catalogo generale dei beni culturali |
+| Marabbecca | Studio di Antonio Di Naro, Università di Palermo, 2024 (letto solo il riassunto) |
+| Buffardello | Museo italiano dell'immaginario folklorico e dizionario della Garfagnana |
+| Pandafeche | Studio di Lia Giancristofaro, 2024, sulla *pantafrica* abruzzese |
+| Donne di fora | Studio di Claudia Geremia, 2024, su processi e raccolte dell'Ottocento |
+| S'Ammutadori, Coga | Enciclopedia Treccani, 1936 e 2011 |
+| Cucibocca, Diavolo di Tufara | Regione Basilicata; Istituto centrale per il patrimonio immateriale |
+
+**Da trattare con cautela**
+
+| Creatura | Problema |
+|---|---|
+| Bisso Galeto | Il serpente con la cresta è attestato. Specchio, veleno e uovo di gallo vengono da pagine divulgative |
+| Biddrina | Il luogo è attestato. I sette anni e le dimensioni no |
+| Linchetto | Il nome è attestato. L'Archivio non trova conferme indipendenti per tutte le sue azioni |
+| Borda | La fonte è un articolo divulgativo; le origini celtiche non sono dimostrate |
+| Gatto Mammone | Le versioni divergono, tra protettore e minaccia; l'origine egizia o fenicia non è provata |
+| Manalonga | Spesso data per veneta, ma le fonti la collocano nel Sannio e a Rapone |
+
+**[proposta]** Nel gioco ogni scheda potrebbe dire con un'icona se un dettaglio è *documentato*, *raccontato* o *inventato da noi*. Per un progetto nato per salvare le leggende sarebbe un segno di serietà raro.
+
+**Streghe e guaritrici.** Masca, Janara, Magara, Macàra, Coga e Bàsura sono nomi dati anche a donne vere, spesso sole e povere, accusate di malefici. Magara, Macàra e Bàsura restano in riserva. Se entrano, meglio come guaritrici da difendere che come nemiche.
 
 ## Riserva
 
@@ -448,29 +548,32 @@ Altre figure presenti nel *Bestiario d'Italia*, da valutare più avanti.
 |---|---|
 | Valle d'Aosta | Drago di Perloz, Diavoli della Val Veny, Dente del Gigante |
 | Piemonte | Serpegatto, Barabio, nani e fate del Lago delle Fate, Drago del lago d'Orta |
-| Lombardia | Gigat, Maghét, Bennie del Garda, Lariosauro, Dama nera di Milano, Bragöla |
-| Trentino-Alto Adige | Tatzelwurm, Caccia selvaggia, Habergeiss, Gigante Grimm |
+| Lombardia | Maghét, Bennie del Garda, Lariosauro, Dama nera di Milano, Bragöla |
+| Trentino-Alto Adige | Tatzelwurm, Habergeiss, Gigante Grimm |
 | Veneto | Ganbaretol, Streghe del Bus de la Lum, Melusina |
 | Friuli-Venezia Giulia | Benandanti, Guriuts, Ucelat, Pavarò |
-| Liguria | Rinoceronte marino, Albero divino, Formiche giganti, Drago di San Fruttuoso |
+| Liguria | Bàsura, Rinoceronte marino, Albero divino, Formiche giganti, Drago di San Fruttuoso |
 | Emilia-Romagna | Azzurrina |
 | Toscana | Sanguetta, Folletti delle porte di Firenze, i molti serpenti locali |
-| Umbria | Serpente Regolo, Cavalli d'argento, Grifo di Narni e Perugia |
+| Umbria | Cavalli d'argento, Grifo di Narni e Perugia |
 | Marche | Strolleca, Lago di Pilato |
 | Lazio | Lupi mannari, Circe, Ninfa di Latina |
 | Abruzzo | Mostro del Fucino |
 | Molise | Cantone della Fata, Uomo Orso di Jelsi, Pesci del Diavolo |
 | Campania | Regina Verde, Drago di Montefusco |
-| Puglia | Pizzomunno e Cristalda, Fata della casa, Gaguro |
+| Puglia | Macàra, Pizzomunno e Cristalda, Fata della casa, Gaguro |
 | Basilicata | Ninfa Ripenia, Masciara, Drago di Venosa |
-| Calabria | Mostro del lago Ampollino, Fuddittu di Reggio |
+| Calabria | Magara, mostro del lago Ampollino, Fuddittu di Reggio |
 | Sicilia | Encelado, Sugghiu, Lu bancu di Disisa, Cavallo senza testa, Polifemo |
-| Sardegna | Coga, Mommotti, Drago Scultone, Mamuthone |
+| Sardegna | Coga, Mommotti, Mamuthone |
 
 Restano fuori i fantasmi di persone realmente vissute (Beatrice Cenci, donna Olimpia, Nina Giustiniani) e i casi di cronaca.
 
-## Fonte
+## Fonti
 
 - [Il Bestiario d'Italia, mappa e tutte le regioni](https://monstermovieitalia.com/2019/02/21/bestiario-italia-mappa-creature-leggendarie-racconti-regioni/), Monster Movie, con le versioni estese di 17 regioni. Emilia-Romagna, Abruzzo e Calabria hanno solo la voce breve.
 
-I testi e le immagini del sito appartengono ai loro autori: qui si riprendono le leggende, non le parole. Se il gioco va avanti conviene contattarli, perché conoscono bene la materia e potrebbero collaborare.
+- [40 creature del folclore italiano](https://www.danilospadaro.it/mostri-italiani/archivio/), Archivio Mostri Italiani, di Danilo Spadaro
+- [Creature del folklore italiano](https://mitologiedelmondo.it/creature-folklore-italiano/), Mitologie del Mondo, di Leonardo Ramos
+
+I testi e le immagini dei siti appartengono ai loro autori: qui si riprendono le leggende, non le parole. Se il gioco va avanti conviene contattarli, perché conoscono bene la materia e potrebbero collaborare.
