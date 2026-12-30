@@ -50,6 +50,44 @@ Alla fine si scopre che a capo di tutto c'è un'entità creduta benefica. Come d
 
 **[proposta]** I portali dovrebbero dare la precedenza alle regioni che ti mancano, altrimenti il caso può ripetere sempre le stesse. Conviene farli apparire ovunque, anche in casa, per chi vive lontano dalle città o si muove poco.
 
+## Dove si nascondono
+
+Le creature possono nascondersi ovunque: oggetti, animali, persone, luoghi. Il nascondiglio dipende dalla loro natura, e la natura viene dalla leggenda originale. È la regola che guida tutto il resto: **aspetto, nascondiglio, comportamento, punto debole e redenzione si ricavano dal racconto**, e si inventa solo dove il racconto tace.
+
+Il gioco assegna le aure a caso, ma tra i bersagli adatti. Un oggetto qualunque può brillare; il Mazapégul, però, lo si cerca nei gatti.
+
+Nella colonna «Origine», **L** indica un nascondiglio o un travestimento preso dalla leggenda, **A** un adattamento nostro **[proposta]**.
+
+| Creatura | Dove si nasconde | Indizio nell'aura | Origine |
+|---|---|---|---|
+| Bérlic | Ombre, luci tonde sul soffitto | Una luna fuori posto | L |
+| Masca Micilina | Persone | Fumo che non brucia | A |
+| Tarantasio | Acqua | Onde senza vento | L |
+| Salvanel | Persone, come il ragazzo della fattoria | Un lampo di rosso | L |
+| Mazariol | Terreno, impronte | Orme che si accendono in fila | L |
+| Anguana | Persone vicino all'acqua | Zoccoli al posto dei piedi | L |
+| Sbilf | Alberi, foglie, corde | L'aura si annoda | L |
+| Bàgiue | Persone | Fumo che non brucia | A |
+| Mazapégul | Gatti | Un berretto rosso tra le orecchie | L |
+| Borda | Nebbia, acqua ferma | L'aura è bendata, senza occhi | L |
+| Linchetto | Cani, gatti, uccelli | La forma non corrisponde all'animale | L |
+| Buffardello | Animali, soprattutto simili alla volpe | L'aura si muove come al vento | L |
+| Thyrus | Aria e acqua stagnante | Un fiato verdastro | L |
+| Sibilla | Rocce, grotte | Un velo che copre i piedi delle sue fate | L |
+| Mazzamurello | Muri | L'aura pulsa a colpi | L |
+| Pandafeche | Gatti, letti | Il respiro rallenta | L |
+| Malumbra | Ombre, dietro le porte | Un'ombra senza padrone | A |
+| Munaciello | Oggetti di casa, edifici vecchi | Cappuccio rosso o nero, secondo l'umore | L |
+| Janara | Porte, scope, cavalli | Trecce impossibili | L |
+| Laurieddhu | Pentole, scarpe, alberi | Lo stesso nastro rosso ovunque | L |
+| Monachicchio | Panni stesi, fogli, sedie | Un soffio d'aria e una risata | L |
+| Fata Morgana | Orizzonte, riflessi | L'oggetto sembra più vicino di quanto sia | L |
+| Donne di fora | Persone, cortili, di notte | Sette aure uguali | L |
+| Janas | Rocce, fili, tessuti | Un filo d'oro | L |
+| S'Ammutadori | Qualsiasi cosa, di notte | Cambia forma a ogni sguardo | L |
+
+L'indizio nell'aura è sempre una **[proposta]**. Chi conosce le storie capisce che cosa ha davanti prima della rivelazione, e può prepararsi.
+
 ## Il bestiario
 
 Ogni scheda contiene:
@@ -57,6 +95,7 @@ Ogni scheda contiene:
 - nome, varianti dialettali, regione e luogo d'origine
 - illustrazione, con la versione corrotta e quella redenta
 - **la storia**, breve e leggibile in un minuto
+- dove si nasconde e come riconoscerne l'aura
 - punto debole e modo per redimerla
 - fonte della leggenda
 
@@ -214,20 +253,24 @@ Tre meccaniche di base coprono così una buona parte del bestiario.
 
 # Scelte delicate
 
-**Persone inquadrate.** Una lente che segna un passante reale come demoniaco può ferire qualcuno e invita a puntare il telefono sugli sconosciuti. **[proposta]** Le persone hanno sempre un'aura neutra; le creature si nascondono in oggetti, animali, ombre e luoghi. È la modifica più importante rispetto alla tua idea iniziale, quindi decidi tu.
+**Persone inquadrate.** Deciso: alcune creature si camuffano da persone, come fanno nelle leggende. **[proposta]** Per evitare che un passante si senta preso di mira:
 
-**Donne realmente processate.** Micilina e le donne di Triora sono esistite e furono vittime. Nel gioco vanno riabilitate, mai sconfitte.
+- la creatura *imita* una persona, non la possiede: appena scoperta si stacca dalla sagoma, e lo scontro prosegue senza di lei;
+- sullo schermo resta solo la sagoma, mai il volto trasformato in mostro;
+- le creature camuffate da persona sono rare, e il gioco non chiede mai di cercarle o seguirle.
+
+**Donne realmente processate.** Micilina e le donne di Triora sono esistite e furono vittime. Nel gioco vanno riabilitate, mai sconfitte, anche quando si nascondono tra le persone.
 
 **Immagini.** Nulla viene salvato né inviato. Il riconoscimento avviene sul telefono.
 
-**Sicurezza.** Niente scontri mentre si cammina: dopo la rivelazione si gioca da fermi.
+**Sicurezza.** Le creature d'acqua devono comparire anche in fontane, bacinelle e bicchieri, così nessuno si avvicina a un canale per trovare la Borda. Niente scontri mentre si cammina: dopo la rivelazione si gioca da fermi.
 
 **Età.** Google Play vieta alle app destinate solo ai bambini di chiedere la posizione. Le norme per le famiglie impongono poi un avviso di sicurezza all'apertura della realtà aumentata. **[proposta]** Pubblico dai 13 anni in su.
 
 # Fattibilità tecnica
 
 - **Sagoma e aura:** ML Kit di Google ha una funzione che ritaglia i soggetti sul dispositivo. È in beta, senza garanzie di stabilità, e richiede Android 7 (API 24) o superiore.
-- **Riconoscere che cosa si inquadra:** esistono funzioni di ML Kit per oggetti ed etichette. Quanto bene distinguano animali e persone va misurato.
+- **Riconoscere che cosa si inquadra:** esistono funzioni di ML Kit per oggetti ed etichette. Quanto bene distinguano animali, persone e singoli oggetti va misurato: da questo dipende quali nascondigli della tabella sono realizzabili.
 - **Portali e creature nello spazio:** ARCore, solo sui telefoni compatibili.
 - **Regione:** posizione approssimativa di Android.
 
@@ -242,10 +285,9 @@ Il rischio maggiore è l'aura in tempo reale: deve essere fluida anche su un tel
 
 # Da decidere
 
-1. Le persone hanno sempre un'aura neutra, o vuoi mantenere l'idea originale?
-2. Che tipo di scontro immagini: riflessi, turni, gesti sullo schermo, enigmi?
-3. Il tono è più fiabesco o più cupo?
-4. Come si chiama la versione italiana?
+1. Che tipo di scontro immagini: riflessi, turni, gesti sullo schermo, enigmi?
+2. Il tono è più fiabesco o più cupo?
+3. Come si chiama la versione italiana?
 
 # Fonti
 
