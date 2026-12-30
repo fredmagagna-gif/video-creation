@@ -103,7 +103,7 @@ Ogni scheda contiene:
 
 # Le storie
 
-Venticinque creature, almeno una per ogni regione. I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
+Venticinque creature, almeno una per ogni regione. Altre 63 sono nel [bestiario esteso](bestiario-esteso.md). I racconti sono riscritti con parole nostre. La redenzione in gioco è sempre una **[proposta]**.
 
 Affidabilità: **A** = nucleo confermato da più fonti, da uno studio o dalla pagina originale; **B** = una fonte sola, o fonti divulgative; le schede B vanno controllate prima di usarle.
 
@@ -131,7 +131,7 @@ Altrove è un folletto vestito di rosso che fa perdere la strada, punisce chi ro
 **Redenzione:** gli chiedi il segreto che il padrone finse di conoscere.
 
 ### Mazariol, Veneto (A)
-Nelle Dolomiti è un vecchio robusto vestito di rosso, con un gran cappello e un mantello nero; nel Bellunese lo raccontano anche piccolo come un bambino. Chi mette il piede su una sua orma deve seguirle tutte, fino alla caverna. Lì beve il latte di una capretta nera e dimentica chi è. Capitò a una ragazza del Primiero, che lo servì per anni e imparò a fare burro e formaggio. Un cacciatore la riconobbe e la riportò a casa, ma la memoria tornò solo quando una vecchina le offrì il latte di una capretta bianca.
+Nelle Dolomiti è un vecchio robusto vestito di rosso, con un gran cappello e un mantello nero; nel Bellunese lo raccontano anche piccolo come un bambino. Chi mette il piede su una sua orma deve seguirle tutte, fino alla caverna. Lì beve il latte di una capretta nera e dimentica chi è. Capitò a una ragazza del Primiero, che lo servì per anni e imparò a fare burro e formaggio. Un cacciatore la riconobbe e la riportò a casa, ma la memoria tornò solo quando una vecchina le offrì il latte di una capretta bianca. A Oderzo invece lo ricordano come un eroe: mise a soqquadro il campo degli Unni con i suoi scherzi, finché i soldati scapparono e Attila rimase solo.
 
 **Redenzione:** segui le orme e trovi il latte bianco prima di dimenticare le tue abilità.
 
@@ -140,8 +140,8 @@ Abita sorgenti, laghi e grotte delle Alpi orientali. È bellissima, vestita di b
 
 **Redenzione:** si purifica la sua sorgente.
 
-### Sbilf, Friuli-Venezia Giulia (B)
-In Carnia gli Sbilfs sono una famiglia intera. Il Licj annoda fili e corde. Il Bagan sta nella stalla e, se lo infastidisci, rovescia i secchi del latte. Il Maçarot fischia prima di colpire e poi si torce dalle risate. Cambiano umore in fretta: possono aiutare un bambino smarrito o far perdere un viandante. Sono golosi di *zûf*, una polentina di farina di mais e latte.
+### Sbilf, Friuli-Venezia Giulia (A)
+In Carnia gli Sbilfs sono una famiglia intera. Il Licj annoda fili e corde. Il Bagan sta nella stalla e, se lo infastidisci, rovescia i secchi del latte. Il Maçarot fischia prima di colpire e poi si torce dalle risate. Il Pamarindo si gonfia fino a bloccare il sentiero. Gli scherzi diventano seri se qualcuno taglia un albero senza motivo. Cambiano umore in fretta: possono aiutare un bambino smarrito o far perdere un viandante. Sono golosi di *zûf*, una polentina di farina di mais e latte.
 
 **Redenzione:** una scodella di zûf e un nodo da sciogliere.
 
@@ -173,7 +173,7 @@ Cugino del Linchetto, gira tra Garfagnana e Lunigiana. È piccolo, vestito di ro
 **Redenzione:** riconosci quale animale è lui prima che cambi il vento.
 
 ### Thyrus, Umbria (A)
-Presso Terni i fiumi ristagnavano e l'aria uccideva. Si diceva che fosse il fiato di un drago, il Thyrus. Un giovane della famiglia Cittadini, stanco di veder morire la sua gente, andò ad affrontarlo e lo trafisse; secondo una versione il sole riflesso sull'armatura aveva accecato la bestia. Il drago è rimasto nello stemma della città. Dietro la storia si legge spesso la bonifica delle paludi.
+Presso Terni i fiumi ristagnavano e l'aria uccideva. Si diceva che fosse il fiato di un drago, il Thyrus. Un giovane della famiglia Cittadini, stanco di veder morire la sua gente, andò ad affrontarlo e lo trafisse; secondo una versione il sole riflesso sull'armatura aveva accecato la bestia, secondo un'altra il giovane l'aveva attirata in un prato fiorito, dove il profumo copriva il suo fiato. Il drago è rimasto nello stemma della città. Dietro la storia si legge spesso la bonifica delle paludi.
 
 **Redenzione:** usi la luce per guidarlo fuori dalla palude.
 
@@ -194,8 +194,8 @@ Ti svegli e non puoi muoverti. Sul petto hai la Pandafeche: una strega, uno spet
 
 ## Sud e isole
 
-### Malumbra, Molise (B)
-La *mal'ombra* appartiene alla stessa famiglia notturna: si siede sul petto e toglie il fiato. La scopa dietro la porta la ferma, perché deve contarne ogni filo prima di entrare.
+### Malumbra, Molise (A)
+La *mal'ombra*, o Malombra, appartiene alla stessa famiglia notturna: si siede sul petto e toglie il fiato. È crudele più che dispettosa, vive vicino alle case e provoca incidenti domestici. La scopa dietro la porta la ferma, perché deve contarne ogni filo, e intanto arriva l'alba. Qualcuno teneva anche un paio di forbici accanto al letto.
 
 **Redenzione:** porti la luce nel punto giusto della stanza.
 
@@ -222,7 +222,7 @@ Fa il solletico ai piedi di chi dorme, ruba le lenzuola, fa volare le carte. A G
 **Redenzione:** gli rendi il cappuccio senza chiedere nulla.
 
 ### Fata Morgana, Calabria (A)
-Un re barbaro arriva a Reggio e vede la Sicilia oltre lo Stretto. Non ha navi. Appare una donna bellissima e, con un incanto, avvicina l'isola tanto che sembra di toccarla. Il re si butta in acqua e annega. Il miraggio esiste davvero, nasce dall'aria fredda vicino al mare sotto uno strato più caldo, e porta il suo nome.
+Un re barbaro arriva a Reggio e vede la Sicilia oltre lo Stretto. Non ha navi. Appare una donna bellissima e, con un incanto, avvicina l'isola tanto che sembra di toccarla. Il re si butta in acqua e annega. Un altro racconto dice che Morgana offrì lo stesso incanto al normanno Ruggero d'Altavilla: lui rifiutò, e per prendere la Sicilia impiegò trent'anni. Il miraggio esiste davvero, nasce dall'aria fredda vicino al mare sotto uno strato più caldo, e porta il suo nome.
 
 **Redenzione:** distingui la costa vera da quella finta.
 
@@ -314,5 +314,6 @@ Le pagine con l'asterisco sono state lette direttamente; le altre solo attravers
 - Fata Morgana: [Voloscontato](https://www.voloscontato.it/italia/la-leggenda-di-fata-morgana-unisce-le-coste-calabresi-a-quelle-sicule.php), [Eroica Fenice](https://www.eroicafenice.com/salotto-culturale/miti-e-leggende-calabresi-le-4-da-conoscere/)
 - Donne di fora: [Religions, MDPI](https://mdpi.com/2077-1444/15/2/161), [Balarm](https://www.balarm.it/news/sette-fate-per-decidere-le-sorti-degli-uomini-l-antica-storia-della-piazzetta-di-palermo-20327)
 - Janas e S'Ammutadori: [Wikipedia, Ammuntadore](https://it.wikipedia.org/wiki/Ammuntadore)*, [L'Unione Sarda, Janas](https://www.unionesarda.it/bella-sardegna/le-janas-le-fate-sarde-della-notte-e-della-memoria-vbuhoaml), [Italia.it](https://www.italia.it/it/sardegna/cosa-fare/domus-de-janas-unesco), [L'Unione Sarda, S'Ammutadori](https://www.unionesarda.it/bella-sardegna/leggende-e-tradizioni/tziu-masedu-lo-scorbutico-vecchietto-che-puniva-i-bambini-ji8teysl)
+- Mazariol, Sbilfs, Malombra, Thyrus, Fata Morgana: [Bestiario d'Italia, Monster Movie](https://monstermovieitalia.com/2019/02/21/bestiario-italia-mappa-creature-leggendarie-racconti-regioni/)*
 - Tecnica: [ML Kit, segmentazione dei soggetti](https://developers.google.com/ml-kit/vision/subject-segmentation/android)*
 - Norme: [Google Play, norme per le famiglie](https://support.google.com/googleplay/android-developer/answer/9893335)*
